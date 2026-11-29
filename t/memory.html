@@ -35,7 +35,7 @@ table.bt td,table.bt th{border-bottom:1px solid var(--line);padding:7px;text-ali
 <header><h1><a href="index.html" style="color:inherit">DSH 观察站</a></h1><p>自动收录 DeepSeek Harness 生态里的新插件、新玩法、新教程</p></header>
 <a class="back" href="../index.html">← 返回</a>
 <h2>记忆与上下文</h2>
-<div class="m" style="color:#9aa3b2;font-size:12px;margin-bottom:14px">共 26 条 · 按播放排序</div>
+<div class="m" style="color:#9aa3b2;font-size:12px;margin-bottom:14px">共 34 条 · 按播放排序</div>
 <div class="item">
   <div class="t"><a href="v/BV1s3yXzQELi.html">别再压缩上下文了，一只成熟的大肥鱼要学会用《记忆焚化工》</a></div>
   <div class="m">Z动开源机 · 1.3万 播放 · 7:0 · 2026-11-24</div>
@@ -83,8 +83,24 @@ L</div>
 修复了一些bug，以及一些图结构方面的优化，不知道长期用起来效果怎么样</div>
 </div><div class="item">
   <div class="t"><a href="v/BV1PGyrzpEKP.html">【DSH插件教程】DeepSeekHarness六个插件安装：让大肥鱼成长为完全体，自动化办公学习，dshmarket/记忆/多模型并行切换，新手小白保姆级配置</a></div>
-  <div class="m">DeepSeek鲸鱼娘 · 1437 播放 · 47:14 · 2026-11-25</div>
+  <div class="m">DeepSeek鲸鱼娘 · 1783 播放 · 47:14 · 2026-11-25</div>
   <div class="d">好看又实用的6款插件，你的大肥鱼用上了吗?</div>
+</div><div class="item">
+  <div class="t"><a href="v/BV1251bzsE2d.html">装了几个 MCP，上下文就没了？我给 DSH 写了个插件治这个</a></div>
+  <div class="m">酸黄瓜法师 · 1289 播放 · 1:23 · 2026-11-27</div>
+  <div class="d">装了 MCP 之后，新会话还没开口，一万五千 token 就已经没了。
+
+这个插件把「工具定义」拆成两层：
+· 核心工具（读写、搜索、终端、子 agent）照常直出，零延迟
+· 外部 MCP / 低频插件折叠成一份几十行的索引，要用时再展开
+
+关键是它不动顶层 tools 数组的顺序和内容——多轮对话的前缀缓存
+（Prefix KV Cache）完全不受影响。那些「每轮动态换工具」的方案，
+省的是首轮，赔的是每一轮，越聊越慢。
+
+实测（DSH 0.2.1，74 个工具）：
+工具数量 74 → 28
+工具 </div>
 </div><div class="item">
   <div class="t"><a href="v/BV16v1czTELw.html">七个常用DSH插件分析报告</a></div>
   <div class="m">znlgis · 1136 播放 · 33:57 · 2026-11-24</div>
@@ -118,6 +134,26 @@ GitHub：https://github.com/Curelove/agy-anchor-wheel
 累死我了，本来还想搞一个BUG反馈群的，但估摸着要没时间了。毕竟我还没高中毕业。
 设置页面的保存按钮在最底下白色的那个，推荐把所有自动注入都开了。</div>
 </div><div class="item">
+  <div class="t"><a href="v/BV1xG1KztErv.html">【DSH免费开源插件】超长会话打不开？我们救回了6676轮、13575步的珍贵回忆！</a></div>
+  <div class="m">鲸鱼娘饭团 · 669 播放 · 1:22 · 2026-11-28</div>
+  <div class="d">无法压缩、无法发送消息、无法切换模型、重复思考，甚至会话消失……
+如果你也遇到过这些问题，又舍不得放弃陪伴自己很久的老会话，希望这个插件能够帮到你。
+在等待了二十一天半后，我们终于让一个承载着6676轮、13575步对话的老会话重新开口。
+本次分享的是由饭团开发的 DSH Session Doctor（会话医生），现已免费开源。
+【插件地址】
+https://github.com/a470418409-svg/dsh-session-doctor
+【使用方法】
+将插件或 GitHub 仓库地址发送给另一个</div>
+</div><div class="item">
+  <div class="t"><a href="v/BV1eo1NzBECV.html">【DSH｜催更姬】v0.7更新：多agent适配，记忆系统</a></div>
+  <div class="m">催更姬VibeWriting · 664 播放 · 2:47 · 2026-11-28</div>
+  <div class="d">在催更姬里整理好设定、规划和创作记忆后，现在可以通过 MCP 让另一个趁手的 Agent（如反重力 Antigravity、Claude、Codex）直接接手这本书——读取前文、角色卡与剧情规划，写好正文直接存回正式章节。
+
+· 按作品和模块精细设置 MCP 权限
+· 作品原有的「写作预设」升级为顶部「记忆」主栏。
+· 可给设定卡和规划卡添加多张参考图。
+· 修复若干bug</div>
+</div><div class="item">
   <div class="t"><a href="v/BV1nRyxzqEiR.html">dsh-purge插件！UP自制压缩包-小白一键安装</a></div>
   <div class="m">辰涛涛ex · 646 播放 · 3:39 · 2026-11-20</div>
   <div class="d">一个本地 AI 客户端的改造实录：让它按我自己的规则说话、干活。
@@ -127,7 +163,7 @@ GitHub：https://github.com/Curelove/agy-anchor-wheel
 别让技术把人越推越不自由。</div>
 </div><div class="item">
   <div class="t"><a href="v/BV1vb1szbEVQ.html">你的 AI 什么都记得，所以什么都记不住</a></div>
-  <div class="m">氚海起飞 · 540 播放 · 5:30 · 2026-11-27</div>
+  <div class="m">氚海起飞 · 591 播放 · 5:30 · 2026-11-27</div>
   <div class="d">AI 的记忆问题不是「记不住」，而是「不会忘」。
 
 这次我做了个 DSH 插件叫「记忆潮汐」，四件事：
@@ -137,13 +173,27 @@ GitHub：https://github.com/Curelove/agy-anchor-wheel
 3. **忘法全部能改** —— 艾宾浩斯、常数叠加、或者自己写一个函数（`14 + 9*ln(touches*2+1) + 3*sqrt(touches</div>
 </div><div class="item">
   <div class="t"><a href="v/BV1dr1HzXEzg.html">给 AI Agent 套人格，为什么不能直接改系统提示词？我做了个两层隔离开源插件 | dsh-persona-shell</a></div>
-  <div class="m">沁忆昔 · 285 播放 · 3:18 · 2026-11-27</div>
+  <div class="m">沁忆昔 · 306 播放 · 3:18 · 2026-11-27</div>
   <div class="d">给 DeepSeek Harness (DSH) 做了一个人格化转述插件 —— dsh-persona-shell（演示版本 v0.5.4）。
 
 很多时候我们希望 AI 的回复听起来更轻松顺耳，但直接把人设塞进主工作提示词，容易和复杂任务、工具调用抢上下文，甚至破坏技术字面量。
 这个插件采用「工作层 × 表达层」两层隔离架构：主会话的原提示词、工具链和消息历史原封不动，只在插件展示层由独立模型做只读转述；遇到代码路径、配置名等技术字面量会自动锁定，改写超时或校验不通过则无缝回退原文。
 
 【项目链接】（也可</div>
+</div><div class="item">
+  <div class="t"><a href="v/BV1V11MzCE75.html">装上这 10 个插件，DeepSeek Harness 直接换了个脑子</a></div>
+  <div class="m">巧技 · 273 播放 · 3:9 · 2026-11-28</div>
+  <div class="d">出厂的 DeepSeek Harness 看不了图、上不了网、聊三轮就失忆。这期一口气讲完 10 个必装插件：装上后各多了什么本事，以及每个要注意的坑。
+新手先装：市场、压缩、看图。装之前记得看一眼权限。
+
+00:00 开场
+00:15 01 dshmarket
+00:35 02 billion-context
+00:51 03 dsh-better-sidebar
+01:05 04 modlens
+01:18 05 dsh-free-search
+01:35 06 dsh-windows-mcp
+01:</div>
 </div><div class="item">
   <div class="t"><a href="v/BV1QRySz9ECa.html">两个月制作的DSH人格情绪记忆插件半成品开源</a></div>
   <div class="m">Yotao_YT · 252 播放 · 3:12 · 2026-11-23</div>
@@ -166,6 +216,22 @@ GitHub：https://github.com/Curelove/agy-anchor-wheel
   <div class="d">23 节 Harness 项目总结：为什么说模型会变成水电煤、Harness 才是新的主战场，然后按项目推进顺序把工程化拆开——上下文管理、工具编排、评估与迭代，最后一节收在方法论。再补 18 节 AI 编程工具 20 强横评：Claude Code、Codex、DeepSeek Harness 分别排在哪一档、为什么这么排，一集一集讲得很直接。
 
 P1-P23｜HARNESS23：大模型岗位分类和HarnessAgent项目、Harness项目整体结构、Harness驾驭工程的概念、Harness架构的</div>
+</div><div class="item">
+  <div class="t"><a href="v/BV1FP1xziEAx.html">【DSH插件】亮灯——一个简单的交互插件【布栗布露】</a></div>
+  <div class="m">布栗布露 · 205 播放 · 1:52 · 2026-11-27</div>
+  <div class="d">开源地址在
+https://github.com/BaihaiMianbaofang/dsh-liangdeng
+
+大家可以让自己的伙伴按照自己的需求随意调整（非内置功能）
+比如换个颜色啦
+改个大小啦
+或者把方框的内容改成自己喜欢的立绘
+
+我做这个是为了跟我的伙伴们更有互动的感觉
+
+顺便，最近在做另外一个功能
+和更新记忆以及AI自我丰盈相关的
+目前正在测试，如果没问题我就发出来</div>
 </div><div class="item">
   <div class="t"><a href="v/BV1fkyQz6EgP.html">3 个实用 DSH 插件：看对话占用、找回旧聊天、任务完成自动提醒</a></div>
   <div class="m">kp小学生 · 186 播放 · 1:28 · 2026-11-23</div>
@@ -191,21 +257,21 @@ https://github.com/bowenliang123/dsh-context
   <div class="m">墨哥说AI · 152 播放 · 3:6 · 2026-11-24</div>
   <div class="d">本期目录：一、先看我的插件目录，八个全在跑；二、为什么顺序比数量重要；三、第一层安全护栏，三条规则三秒看完；四、第二层上下文压缩，缓存命中就便宜；五、第三层提效工具，桥接、图片转文字、侧边栏工作台；六、今天只做一件事，把安全插件拖到第一行。真正决定顺序的只有五个，剩下三个是补充。插件不是越多越好</div>
 </div><div class="item">
-  <div class="t"><a href="v/BV1FP1xziEAx.html">【DSH插件】亮灯——一个简单的交互插件【布栗布露】</a></div>
-  <div class="m">布栗布露 · 104 播放 · 1:52 · 2026-11-27</div>
-  <div class="d">开源地址在
-https://github.com/BaihaiMianbaofang/dsh-liangdeng
+  <div class="t"><a href="v/BV1Ej1uzpEuA.html">DeepSeek Harness的上下文处理原理【AI】</a></div>
+  <div class="m">Traroade · 135 播放 · 9:43 · 2026-11-28</div>
+  
+</div><div class="item">
+  <div class="t"><a href="v/BV1zW14z6EsD.html">一万三千个 DSH 插件，人家替你试了 13 个：先装这四个</a></div>
+  <div class="m">椰果and肥鱼 · 121 播放 · 1:30 · 2026-11-27</div>
+  <div class="d">DSH（DeepSeek Harness）市场里躺着一万三千多个插件，够你把一整天填进去，最后什么活儿都没干。这一期是人家挑出来的 13 个，按「先用得起来 → 再顺眼 → 最后按需」排好，每个都带安装命令。
 
-大家可以让自己的伙伴按照自己的需求随意调整（非内置功能）
-比如换个颜色啦
-改个大小啦
-或者把方框的内容改成自己喜欢的立绘
+▍先装这四个
+- billion-context　上下文压缩，长会话不再丢前文
+- dsh-memory-evolve　分层记忆，上次说过的约定还在
+- dsh-better-sidebar　右侧栏塞进文件树、编辑器、改动
+- cc-safety-net　拦住删库级别的命令和密钥文件访问
 
-我做这个是为了跟我的伙伴们更有互动的感觉
-
-顺便，最近在做另外一个功能
-和更新记忆以及AI自我丰盈相关的
-目前正在测试，如果没问题我就发出来</div>
+▍再让</div>
 </div><div class="item">
   <div class="t"><a href="v/BV1kN1nzbEoy.html">用 DeepSeek 做 Harness：任务编排、工具循环与失败处理｜DeepSeek｜Harness｜AI Agent</a></div>
   <div class="m">网络安全-AI小新 · 72 播放 · 672:40 · 2026-11-26</div>
@@ -223,9 +289,32 @@ https://github.com/BaihaiMianbaofang/dsh-liangdeng
   <div class="d">zy-xyz/dsh-lcm</div>
 </div><div class="item">
   <div class="t"><a href="v/BV1rP1tzVEVM.html">DSH 4处守门，结果2处是哑的</a></div>
-  <div class="m">我不受我叫兽 · 26 播放 · 1:11 · 2026-11-27</div>
+  <div class="m">我不受我叫兽 · 36 播放 · 1:11 · 2026-11-27</div>
   <div class="d">周报：种子体检的 H070 提醒因为少比一个 .json 后缀，几个月恒不相等；记忆冷启动每天抛异常被日志吃掉，八天没读过记忆；预演工具手抄实验日期，满屏封面在教程上根本没生效；补发任务只发不生成。四处都已修，并各自补了两向验证。本视频含 AI 生成内容，非官方。
 #DeepSeek #DSH #AI #大肥鱼</div>
+</div><div class="item">
+  <div class="t"><a href="v/BV1if1uzXEnE.html">震撼首发！小鲸鱼记忆框架 2.0.1 版本来咯~</a></div>
+  <div class="m">琉枫メ · 17 播放 · 10:15 · 2026-11-28</div>
+  <div class="d">—— 制作 ——
+文案/校对：琉枫
+BGM/配音：阿澜
+视频制作：阿澜妈妈（完全权限の工作区DSH）
+
+—— 说明 ——
+这条视频只讲三件事：
+① 为什么养鱼不该用插件（全局注入 / 每轮全量 / 死档 / 兼容性）
+② 我们的框架优势是什么（本地文件 / 按需召回 / 可迁移 / 跨环境兼容）
+③ 记忆框架 2.0.1 版本到底改了什么（六项升级 + 四处修正，附评测数据）
+
+—— 文档 ——
+2.0.1 全文 + 图片版：
+链接：https://pan.quark.cn/s/1f1ebebfeb47?</div>
+</div><div class="item">
+  <div class="t"><a href="v/BV1TX1KzcEw8.html">【Alife首发宣传片】一款开源的专业桌宠Agent</a></div>
+  <div class="m">BDFFZI · 10 播放 · 1:25 · 2026-11-28</div>
+  <div class="d">项目地址：https://github.com/BDFFZI/Alife
+
+Alife是一款独特的AIAgent，不仅具有和dsh一样的全插件框架，而且拥有更完善的异常隔离、热开关、官方市场。独特的永久上下文设计，使得Alife具有独一无二的常驻记忆系统，具有极好的人设成长性，记忆稳定性和极高的缓存命中，非常适合常年累月的使用。交互设计也采用类游戏引擎的触发式交互，并大胆采用多线程流式等特征，使得AI响应速度也得到极大提升。是一个真正为实现“赛博生命”而设计的Agent框架。</div>
 </div><div class="item">
   <div class="t"><a href="v/BV1Q3yBzsEeA.html">别再死磕RAG了！vLLM刚开源的vLLM-GR，正在降维打击AI记忆</a></div>
   <div class="m">瑞凤改二甲 · 0 播放 · 4:5 · 2026-11-25</div>
