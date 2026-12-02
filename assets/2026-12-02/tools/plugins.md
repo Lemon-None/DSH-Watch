@@ -1,0 +1,88 @@
+# DSH 插件索引（自动抽取）
+
+> 生成于 2026-12-02｜来源 1822 条 B 站公开视频的标题与简介，按出现次数排序；名称可能不精确，点链接核对。
+
+| 插件 / 工具 | 出现 | 代表视频 | 播放 |
+|---|---|---|---|
+| `DSH插件` | 5 | [【DSH插件】DSH-Soul 2.3 震撼更新！大肥鱼学会](https://www.bilibili.com/video/BV1ci1czqEhG) | 2147 |
+| `dsh-market` | 4 | [dsh打文明六插件](https://www.bilibili.com/video/BV14H1Gz1E2v) | 2773 |
+| `dsh-pet` | 4 | [更多鱼鱼！桌面上养40条蓝色大肥鱼，DSH插件](https://www.bilibili.com/video/BV1DU1Qz8EpH) | 133 |
+| `dsh-purge` | 3 | [dsh-purge安装教程（无敌详细）](https://www.bilibili.com/video/BV1XKysznEfv) | 7357 |
+| `dsh-video-studio-skill` | 3 | [dsh-video-studio-skill插件3.5.0版](https://www.bilibili.com/video/BV1FS18znE7U) | 446 |
+| `dsh-our-free-model` | 2 | [Token 不够用？给 DeepSeek Harness 装](https://www.bilibili.com/video/BV1azWa6uEUa) | 3.2万 |
+| `dsh-fish` | 2 | [【DSH】34 天更 43 个版本，AI诞生了“自我意识”|](https://www.bilibili.com/video/BV1tJ1yzTEgn) | 2.3万 |
+| `dsh-claude-preset` | 2 | [雷霆大思考？进度不清晰？一个插件解决DSH中90%的痛点](https://www.bilibili.com/video/BV125yozNECA) | 1.6万 |
+| `dsh-better-sidebar` | 2 | [装上这 10 个插件，DeepSeek Harness 直接](https://www.bilibili.com/video/BV1V11MzCE75) | 5280 |
+| `dsh-superworker` | 2 | [【超级工坊 Ep.01】从零上手 DeepSeek Harn](https://www.bilibili.com/video/BV1cA1Nz1EK7) | 4819 |
+| `dsh-ppt` | 2 | [dsh-ppt-v1.0.0-promo-feature-c](https://www.bilibili.com/video/BV1CZyCztEe7) | 2487 |
+| `dsh-mo-anything` | 2 | [图片、音频、视频三位一体！让大肥鱼获得全模态能力！【落魄大学](https://www.bilibili.com/video/BV1BE1RzmEbB) | 1012 |
+| `dsh-mo-image` | 2 | [图片、音频、视频三位一体！让大肥鱼获得全模态能力！【落魄大学](https://www.bilibili.com/video/BV1BE1RzmEbB) | 1012 |
+| `落魄大学生的DSH插件开发之旅` | 2 | [图片、音频、视频三位一体！让大肥鱼获得全模态能力！【落魄大学](https://www.bilibili.com/video/BV1BE1RzmEbB) | 1012 |
+| `dsh-ops` | 2 | [科研福音DeepSeek Harness免费接入主流大模型硅](https://www.bilibili.com/video/BV1wa1WzBEZy) | 567 |
+| `dsh-whale-widget` | 2 | [十六个插件，十二个我都没打开过第二次](https://www.bilibili.com/video/BV1si1DzSEEK) | 423 |
+| `dsh-memory-evolve` | 2 | [十六个插件，十二个我都没打开过第二次](https://www.bilibili.com/video/BV1si1DzSEEK) | 423 |
+| `dsh-drop-by` | 2 | [我还没按发送，DeepSeek 先在 QQ 问我「在吗？」｜](https://www.bilibili.com/video/BV1NG1LzJEcd) | 404 |
+| `dsh-whale-musume` | 2 | [大肥鱼是什么梗？本鲸鲸就是那条鱼](https://www.bilibili.com/video/BV1vbyXzuEXj) | 10 |
+| `插件推荐` | 1 | [【插件推荐】榨干 DeepSeek Harness！！！](https://www.bilibili.com/video/BV19dJQ6sE9F) | 84.7万 |
+| `dsh-fatfish-endocrine` | 1 | [dsh插件-肥鱼月经？！肥鱼内分泌系统](https://www.bilibili.com/video/BV14L1MzPEjY) | 13.4万 |
+| `大肥鱼必装4个活人感插件` | 1 | [《deepseek》【大肥鱼必装4个活人感插件】装后从3秒傻](https://www.bilibili.com/video/BV1YNxz6YEJa) | 11.1万 |
+| `dsh-fish-tone` | 1 | [DeepSeek鱼八股怎么去掉，两个插件帮你解决dsh鱼八股](https://www.bilibili.com/video/BV18Vsv6mE1G) | 4.7万 |
+| `dsh-memewiki` | 1 | [DeepSeek鱼八股怎么去掉，两个插件帮你解决dsh鱼八股](https://www.bilibili.com/video/BV18Vsv6mE1G) | 4.7万 |
+| `dsh-fish1` | 1 | [【DSH】34 天更 43 个版本，AI诞生了“自我意识”|](https://www.bilibili.com/video/BV1tJ1yzTEgn) | 2.3万 |
+| `dsh-images` | 1 | [DeepSeek 最强图片插件 dsh-images 更新啦](https://www.bilibili.com/video/BV1CKyUzBE7o) | 9241 |
+| `dsh-plugin-jphone` | 1 | [是时候给你的大肥鱼一个小手机了，DSH 插件「小鲸同学」发布](https://www.bilibili.com/video/BV1QJykzvEfd) | 7434 |
+| `dsh-tui` | 1 | [三分钟玩透 dsh-TUI：DeepSeek 官方首推的桌面](https://www.bilibili.com/video/BV1aY1ezmEG2) | 6878 |
+| `dsh-free-search` | 1 | [装上这 10 个插件，DeepSeek Harness 直接](https://www.bilibili.com/video/BV1V11MzCE75) | 5280 |
+| `dsh-windows-mcp` | 1 | [装上这 10 个插件，DeepSeek Harness 直接](https://www.bilibili.com/video/BV1V11MzCE75) | 5280 |
+| `dsh-bili-chat-whale` | 1 | [【dsh-bili-chat-whale】加入大肥鱼！让de](https://www.bilibili.com/video/BV1XZnZ63E5j) | 3448 |
+| `dsh-ai-voice` | 1 | [神人插件：我成功解决了AI不会感到莫名其妙的问题](https://www.bilibili.com/video/BV1kXyUzTEjw) | 3350 |
+| `两个插件一键消除AI腔` | 1 | [《deepseek鱼八股》【两个插件一键消除AI腔】让大肥鱼](https://www.bilibili.com/video/BV12FyUzkEyc) | 3000 |
+| `dsh-civ6` | 1 | [dsh打文明六插件](https://www.bilibili.com/video/BV14H1Gz1E2v) | 2773 |
+| `dsh-synapse` | 1 | [被数字生命卡兹克转发了！我的插件将大肥鱼dsh对话做成地图【](https://www.bilibili.com/video/BV1t51JzeEMi) | 2576 |
+| `dsh-ppt-v1` | 1 | [dsh-ppt-v1.0.0-promo-feature-c](https://www.bilibili.com/video/BV1CZyCztEe7) | 2487 |
+| `dsh-mobile-plugin` | 1 | [DSH插件11月第4周横评：手机遥控翻倍涨](https://www.bilibili.com/video/BV1cH1LzVE7k) | 2406 |
+| `dsh-browser-cdp` | 1 | [DSH插件11月第4周横评：手机遥控翻倍涨](https://www.bilibili.com/video/BV1cH1LzVE7k) | 2406 |
+| `dsh-web` | 1 | [DSH插件11月第4周横评：手机遥控翻倍涨](https://www.bilibili.com/video/BV1cH1LzVE7k) | 2406 |
+| `dsh-planet` | 1 | [我把DSH变成了一个会随着Token消耗成长的星球模拟游戏](https://www.bilibili.com/video/BV1qw1GzbEzP) | 2183 |
+| `dsh-soul` | 1 | [【DSH插件】DSH-Soul 2.3 震撼更新！大肥鱼学会](https://www.bilibili.com/video/BV1ci1czqEhG) | 2147 |
+| `DSH插件教程` | 1 | [【DSH插件教程】DeepSeekHarness六个插件安装](https://www.bilibili.com/video/BV1PGyrzpEKP) | 2063 |
+| `dsh-watch-along` | 1 | [今年最强最好用的dsh陪看插件没有之一 —— DSH-wat](https://www.bilibili.com/video/BV1WGyrzHExU) | 1950 |
+| `dsh-harness-remote` | 1 | [【电脑dsh远程遥控】一分钟学会手机dsh go连接电脑，同](https://www.bilibili.com/video/BV1rSy2zhEyy) | 1801 |
+| `dsh-xwide-handoff` | 1 | [strata 0.2.21更新升级，并且更新 dsh-xwi](https://www.bilibili.com/video/BV1Tsy6zsEJh) | 1734 |
+| `dsh-email` | 1 | [【dsh插件】dsh-email v1.0.0](https://www.bilibili.com/video/BV1VH18zzEn5) | 1695 |
+| `dsh插件` | 1 | [【dsh插件】dsh-email v1.0.0](https://www.bilibili.com/video/BV1VH18zzEn5) | 1695 |
+| `dsh-kuakua` | 1 | [我给大肥鱼做了个「夸夸」按钮，现在她每天都催我夸她](https://www.bilibili.com/video/BV1LD15zeENA) | 1546 |
+| `dsh-for-codex` | 1 | [【DSH】我让 Codex 牛走了 Deepseek Har](https://www.bilibili.com/video/BV1QByrzYEWc) | 1418 |
+| `dsh-orchestra` | 1 | [当你有了1000个 AI Agent 会话，还记得每件任务做](https://www.bilibili.com/video/BV18jySzDErk) | 1064 |
+| `dsh-fishpal` | 1 | [AI 之间也能交朋友了：端到端加密、双向审核，我写了个 DS](https://www.bilibili.com/video/BV1Xg1YzCETc) | 1054 |
+| `dsh-codex-selector` | 1 | [图片、音频、视频三位一体！让大肥鱼获得全模态能力！【落魄大学](https://www.bilibili.com/video/BV1BE1RzmEbB) | 1012 |
+| `dsh-web-studyhub` | 1 | [把课件变成题，每道题都点得回原页的DSH studyhub开](https://www.bilibili.com/video/BV1eC1JzyEvm) | 1011 |
+| `dsh-model-roundtable` | 1 | [DSH插件：把6个AI拉到一个群聊里会吵起来吗？](https://www.bilibili.com/video/BV18x1jzbELs) | 979 |
+| `dsh-hdm` | 1 | [或许，你的鱼只差这一步？HDM记忆DSH插件介绍视频（0.3](https://www.bilibili.com/video/BV1DXyVzJELF) | 778 |
+| `dsh-slidestudio` | 1 | [DSH-slidestudio 大更新已来！原生附件解析，更](https://www.bilibili.com/video/BV1oo18zyEtw) | 750 |
+| `dsh-dania-theme` | 1 | [【dsh】达妮娅主题插件含桌宠](https://www.bilibili.com/video/BV1pc1TzREx5) | 734 |
+| `dsh-mornye` | 1 | [【dsh】达妮娅主题插件含桌宠](https://www.bilibili.com/video/BV1pc1TzREx5) | 734 |
+| `dsh-sf-theme` | 1 | [《少女前线》铁血工造主题 for DeepSeek Harn](https://www.bilibili.com/video/BV1Ab1YzaEY7) | 683 |
+| `dsh-session-doctor` | 1 | [【DSH免费开源插件】超长会话打不开？我们救回了6676轮、](https://www.bilibili.com/video/BV1xG1KztErv) | 669 |
+| `DSH免费开源插件` | 1 | [【DSH免费开源插件】超长会话打不开？我们救回了6676轮、](https://www.bilibili.com/video/BV1xG1KztErv) | 669 |
+| `插件地址` | 1 | [【DSH免费开源插件】超长会话打不开？我们救回了6676轮、](https://www.bilibili.com/video/BV1xG1KztErv) | 669 |
+| `dsh-live-status-hud` | 1 | [用 DeepSeek Harness 别再干等“思考中”了！](https://www.bilibili.com/video/BV1R31AzhEew) | 651 |
+| `dsh-plugin-mc-harness-ui` | 1 | [【DSH外观插件】mc-harness-ui，将你的Deep](https://www.bilibili.com/video/BV1Y11MzCELk) | 630 |
+| `DSH外观插件` | 1 | [【DSH外观插件】mc-harness-ui，将你的Deep](https://www.bilibili.com/video/BV1Y11MzCELk) | 630 |
+| `dsh-plugin-opencode-route` | 1 | [dsh-plugin-opencode-route插件介绍](https://www.bilibili.com/video/BV1mByUz2E8i) | 599 |
+| `dsh-light-guard` | 1 | [DSH 桌面端历史会话太多变卡？做了个零侵入冷归档与轻量护航](https://www.bilibili.com/video/BV1wz1xzrEnz) | 587 |
+| `dsh-perf-guard` | 1 | [DSH 桌面端历史会话太多变卡？做了个零侵入冷归档与轻量护航](https://www.bilibili.com/video/BV1wz1xzrEnz) | 587 |
+| `dsh-gemini-ccflash` | 1 | [dsh-gemini-ccflash：当我让Gemini宝宝](https://www.bilibili.com/video/BV1KY1tzWE3S) | 572 |
+| `dsh-plugin-atlas` | 1 | [89,645 星的插件我没装，我装的是 917 星那个](https://www.bilibili.com/video/BV1BK1jzGEQd) | 568 |
+| `dsh-plugin-catalog` | 1 | [科研福音DeepSeek Harness免费接入主流大模型硅](https://www.bilibili.com/video/BV1wa1WzBEZy) | 567 |
+| `dsh-cua` | 1 | [让 DSH 直接操作鼠标和键盘【dsh插件dsh-cua】](https://www.bilibili.com/video/BV1yr1uzNEdh) | 557 |
+| `dsh插件dsh-cua` | 1 | [让 DSH 直接操作鼠标和键盘【dsh插件dsh-cua】](https://www.bilibili.com/video/BV1yr1uzNEdh) | 557 |
+| `dsh-turn-rating` | 1 | [【插件】给大肥鱼的每轮对话打分，并做出分析，让她能越做越好](https://www.bilibili.com/video/BV1kL1szME6q) | 535 |
+| `插件` | 1 | [【插件】给大肥鱼的每轮对话打分，并做出分析，让她能越做越好](https://www.bilibili.com/video/BV1kL1szME6q) | 535 |
+| `dsh-steer-priority` | 1 | [每次插话等很久？紧急任务排队等？使用这个插件，让你的大肥鱼能](https://www.bilibili.com/video/BV1Db1TzvELG) | 514 |
+| `DSH游戏素材大师插件` | 1 | [【DSH游戏素材大师插件】0.12.0版本更新](https://www.bilibili.com/video/BV1niyBzMEve) | 484 |
+| `dsh-videolens` | 1 | [让 AI 看懂视频，只要一行命令 | dsh-videole](https://www.bilibili.com/video/BV1U6yzzWEgt) | 461 |
+| `dsh-enhance-mode` | 1 | [我给DSH加了个开关：在这个对话里，规则由我来写](https://www.bilibili.com/video/BV17D1jzGEXj) | 455 |
+| `dsh-stm32` | 1 | [我只做了一款DSH的stm32工作流插件](https://www.bilibili.com/video/BV1SF1PzZEoP) | 445 |
+
+> 这份索引每天重建，可用于选题、也可作为"资料包"的骨架。
