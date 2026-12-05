@@ -1,0 +1,57 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 11 期｜DSH 圈的三个信号：记忆成了基础设施、插件细分到职业、模型开始互相&quot;打工&quot;</title><style>:root{--bg:#0f1115;--card:#171a21;--line:#262b36;--txt:#e6e8ee;--dim:#9aa3b2;--acc:#4da3ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.7 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:900px;margin:0 auto;padding:28px 18px 60px}
+header h1{font-size:22px;margin:0 0 6px}header p{color:var(--dim);margin:0 0 18px;font-size:13px}
+.stat{display:flex;gap:18px;color:var(--dim);font-size:13px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:18px}
+.stat b{color:var(--txt)}
+h2{font-size:16px;margin:26px 0 10px;padding-left:8px;border-left:3px solid var(--acc)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.item .t{font-weight:600;font-size:15px;margin-bottom:4px}
+.item .m{color:var(--dim);font-size:12px}
+.item .d{color:var(--dim);font-size:13px;margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tag{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line);border-radius:99px;padding:1px 8px;margin-right:6px}
+.back{display:inline-block;margin-bottom:14px;font-size:13px}
+.note{color:var(--dim);font-size:12px;margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
+.works{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}
+.wcover img{width:260px;border-radius:8px;display:block}
+.wmeta .wt{font-size:16px;font-weight:700;margin-bottom:6px}
+.wmeta .wm{color:var(--dim);font-size:12px;margin-bottom:10px}
+.wlink{font-size:13px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px;margin:10px 0}
+.gallery figure{margin:0}
+.gallery img{width:100%;border-radius:8px;border:1px solid var(--line);display:block;transition:transform .15s}
+.gallery a:hover img{transform:translateY(-2px);border-color:var(--acc)}
+.gallery .cap{font-size:11px;color:var(--dim);margin-top:6px;line-height:1.5}
+.chart{width:100%;border:1px solid var(--line);border-radius:10px;margin-bottom:12px}
+table.bt{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+table.bt td,table.bt th{border-bottom:1px solid var(--line);padding:7px;text-align:left}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}
+.chips a{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:3px 10px;color:var(--dim)}
+@media(max-width:520px){.works{flex-direction:column;align-items:flex-start}.wcover img{width:100%}}
+@media(max-width:520px){.wrap{padding:18px 12px 40px}}</style></head><body><div class="wrap">
+<header><h1><a href="index.html" style="color:inherit">DSH 观察站</a></h1><p>自动收录 DeepSeek Harness 生态里的新插件、新玩法、新教程</p></header>
+<a class="back" href="../index.html">← 返回</a>
+<h2>第 11 期｜DSH 圈的三个信号：记忆成了基础设施、插件细分到职业、模型开始互相&quot;打工&quot;</h2>
+<div class="m" style="color:#9aa3b2;font-size:12px;margin-bottom:14px">2026-12-05</div>
+<div class="article"><blockquote style="border-left:3px solid #262b36;margin:10px 0;padding:2px 12px;color:#9aa3b2">本期基于 82 条新增素材（12-03 起、已过滤且未在往期用过）筛出 5 条展开，判断只依据标题、简介与数据。</blockquote>
+<h2>信号一：记忆插件开始有&quot;下载量&quot;和&quot;架构&quot;</h2>
+<ul><li><strong>灵枢记忆系统</strong>（2494 播放，1:10）：宣布<strong>累计 10 万下载</strong>，稳定版发布，slogan 是&quot;留住你们聊过的事，也留住她是谁&quot;</li><li><strong>AgentSoul v4</strong>（1097 播放，14:30）：纯工程视角拆解 ECHO 长期记忆与跨端同步、Rust + Node 双核</li></ul>
+<p>前几周记忆还只是&quot;反压缩&quot;的理念，现在出现了两个具体指标：<strong>下载量</strong>（10 万说明有真实用户）和<strong>架构</strong>（跨端同步、双核）。这说明记忆正在从&quot;插件&quot;变成&quot;基础设施&quot;。</p>
+<p><strong>判断</strong>：记忆是这个生态里唯一可能长出&quot;标准&quot;的方向——模型会换、界面会换，但&quot;她记得我&quot;这件事一旦成立就很难放弃。做记忆的人要小心两件事：数据可迁移（别把用户锁死）和隐私（记得越多越敏感）。</p>
+<h2>信号二：插件开始按&quot;职业&quot;细分</h2>
+<ul><li><strong>《更适合小画师的 DSH 插件》</strong>（1865 播放，40 秒）：直接点名&quot;小画师&quot;，装一条命令就能用</li><li><strong>MC 光影工坊 v3.2</strong>（913 播放）：一句话生成整套光影包，4468 个可调参数，还能把老包移植到新版本</li><li>同类还有星布谷地工具箱（面向某款游戏的开服工具）</li></ul>
+<p>这些插件不再说&quot;我能干什么&quot;，而是说&quot;<strong>我是给谁用的</strong>&quot;——小画师、MC 玩家、某个游戏的服主。</p>
+<p><strong>判断</strong>：这是插件竞争进入成熟期的标志。通用插件拼不过官方和厂商，但&quot;某一人群的某一件麻烦事&quot;永远有位置。做插件的人如果还在做&quot;全能助手&quot;，建议立刻换思路。</p>
+<h2>信号三：模型开始互相&quot;打工&quot;</h2>
+<ul><li><strong>dsh-gemini-ccflash</strong>（609 播放，3:04）：让 Gemini 给 DSH 写提示词</li><li>之前还有&quot;把 6 个 AI 拉进一个群聊&quot;、&quot;AI 之间交朋友&quot;</li></ul>
+<p>一个模型负责写指令，另一个负责执行；或者两个模型互相审查。<strong>模型从&quot;被使用&quot;变成&quot;互相协作&quot;</strong>，这是今年这批工具里最容易被低估的变化。</p>
+<p><strong>判断</strong>：多模型协作的门槛正在下降（一条命令装插件），但真正的价值在&quot;分工设计&quot;——谁负责规划、谁负责执行、谁负责验收。这件事目前没人做好，包括官方。</p>
+<hr style="border:none;border-top:1px solid #262b36;margin:18px 0">
+<p>*本期最值得跟的一条线：记忆插件的「10 万下载」是不是真的（可以看 GitHub star 和 issues 活跃度），如果是，它就是第一个跑出规模效应的个人插件。*</p>
+<h2>原文链接</h2>
+<ul><li>灵枢记忆系统累计 10 万下载 — https://www.bilibili.com/video/BV1fdkpzHEju</li><li>AgentSoul v4：ECHO 长期记忆与跨端同步 — https://www.bilibili.com/video/BV1skkpzwEGE</li><li>更适合小画师的 DSH 插件 — https://www.bilibili.com/video/BV179kCz5EWm</li><li>MC 光影工坊 v3.2：一句话做光影 — https://www.bilibili.com/video/BV1NzkCz9EW2</li><li>dsh-gemini-ccflash：让 Gemini 给 DSH 写提示词 — https://www.bilibili.com/video/BV1rRk4zBEQX</li></ul></div>
+<div class="note">本站由自动化流程维护：每 30 分钟收录一次，内容来自 B 站公开信息，仅作索引与摘要。若链接失效或内容有误，请联系维护者。</div>
+</div></body></html>
