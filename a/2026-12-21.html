@@ -1,0 +1,57 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 27 期｜DSH 圈的三个信号：Harness 本身成了变量、记忆方案开始&quot;去插件化&quot;、&quot;自己动手修&quot;的梗文化</title><style>:root{--bg:#0f1115;--card:#171a21;--line:#262b36;--txt:#e6e8ee;--dim:#9aa3b2;--acc:#4da3ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.7 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:900px;margin:0 auto;padding:28px 18px 60px}
+header h1{font-size:22px;margin:0 0 6px}header p{color:var(--dim);margin:0 0 18px;font-size:13px}
+.stat{display:flex;gap:18px;color:var(--dim);font-size:13px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:18px}
+.stat b{color:var(--txt)}
+h2{font-size:16px;margin:26px 0 10px;padding-left:8px;border-left:3px solid var(--acc)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.item .t{font-weight:600;font-size:15px;margin-bottom:4px}
+.item .m{color:var(--dim);font-size:12px}
+.item .d{color:var(--dim);font-size:13px;margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tag{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line);border-radius:99px;padding:1px 8px;margin-right:6px}
+.back{display:inline-block;margin-bottom:14px;font-size:13px}
+.note{color:var(--dim);font-size:12px;margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
+.works{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}
+.wcover img{width:260px;border-radius:8px;display:block}
+.wmeta .wt{font-size:16px;font-weight:700;margin-bottom:6px}
+.wmeta .wm{color:var(--dim);font-size:12px;margin-bottom:10px}
+.wlink{font-size:13px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px;margin:10px 0}
+.gallery figure{margin:0}
+.gallery img{width:100%;border-radius:8px;border:1px solid var(--line);display:block;transition:transform .15s}
+.gallery a:hover img{transform:translateY(-2px);border-color:var(--acc)}
+.gallery .cap{font-size:11px;color:var(--dim);margin-top:6px;line-height:1.5}
+.chart{width:100%;border:1px solid var(--line);border-radius:10px;margin-bottom:12px}
+table.bt{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+table.bt td,table.bt th{border-bottom:1px solid var(--line);padding:7px;text-align:left}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}
+.chips a{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:3px 10px;color:var(--dim)}
+@media(max-width:520px){.works{flex-direction:column;align-items:flex-start}.wcover img{width:100%}}
+@media(max-width:520px){.wrap{padding:18px 12px 40px}}</style></head><body><div class="wrap">
+<header><h1><a href="index.html" style="color:inherit">DSH 观察站</a></h1><p>自动收录 DeepSeek Harness 生态里的新插件、新玩法、新教程</p></header>
+<a class="back" href="../index.html">← 返回</a>
+<h2>第 27 期｜DSH 圈的三个信号：Harness 本身成了变量、记忆方案开始&quot;去插件化&quot;、&quot;自己动手修&quot;的梗文化</h2>
+<div class="m" style="color:#9aa3b2;font-size:12px;margin-bottom:14px">2026-12-21</div>
+<div class="article"><blockquote style="border-left:3px solid #262b36;margin:10px 0;padding:2px 12px;color:#9aa3b2">本期基于 98 条新增素材（12-19 起、已过滤且未在往期用过）筛出 5 条展开，判断只依据标题、简介与数据。</blockquote>
+<h2>信号一：同一个模型，换个 Harness 差 7.1 分</h2>
+<ul><li><strong>《同一个模型，换个 Harness 差 7.1 分》</strong>（1471 播放，1:05）：官方 61.1 分，第三方用 DSH 跑的分数与它差了 7.1——作者还提到&quot;DeepSeek 回应：为什么用 Claude Code 跑分&quot;</li></ul>
+<p>这是第一次把<strong>&quot;Harness 值不值&quot;量化</strong>：模型是同一个，得分却不一样。换句话说，<strong>harness 不是壳，它影响结果</strong>。</p>
+<p><strong>判断</strong>：这条对做变现的人很关键——<strong>如果你在卖&quot;帮别人选 harness / 配 harness&quot;，这个 7 分的差距就是你的报价依据</strong>。同时它也提醒：以后比较工具不能只比模型，<strong>工具链本身是个变量</strong>。</p>
+<h2>信号二：记忆方案开始&quot;去插件化&quot;</h2>
+<ul><li><strong>《小鲸鱼记忆框架 v2.0.2 最终版——非插件、省 Token、兼容性强》</strong>（1310 播放，10:49）</li></ul>
+<p>前几期我们记录过&quot;插件想变平台&quot;（第 17 期 AgentSoul 解耦）。今天这条更彻底：<strong>它干脆不做成插件</strong>，而是一个独立框架，主打&quot;省 token + 兼容&quot;。</p>
+<p><strong>判断</strong>：这是对&quot;插件形态&quot;的一次反问——插件要跟官方版本、要抢入口、会被集成；<strong>框架只要求你运行它</strong>。如果这类&quot;非插件方案&quot;越来越多，插件生态会被抽掉一层底座。</p>
+<h2>信号三：梗文化出现了——&quot;我修复了 DSH 要花 Token 的 BUG&quot;</h2>
+<ul><li><strong>《[赤石插件] 我修复了 dsh 要花费 Token 的 BUG》</strong>（<strong>7928 播放</strong>，2:00）：一句玩笑话，把&quot;花钱&quot;做成了梗</li><li>同一批还有&quot;表情包插件 1.1.2：大肥鱼终于会玩梗了&quot;（1147 播放）、&quot;不用 ComfyUI、不烧 token&quot;</li></ul>
+<p>一个生态开始自嘲，说明它的用户已经足够多、也足够熟。<strong>&quot;修了要花钱的 bug&quot;能拿 7 千多播放</strong>，说明这句话在这个圈子里有共识。</p>
+<p><strong>判断</strong>：梗是社区的黏合剂。对内容创作者来说，<strong>能造梗的人比会写教程的人更有长期价值</strong>——教程会过时，梗会留下来。</p>
+<hr style="border:none;border-top:1px solid #262b36;margin:18px 0">
+<p>*本期最值得跟的一条线：那个&quot;差 7.1 分&quot;的数据会不会被官方或第三方复测。如果复测结果差距缩小，说明是跑分方法问题；如果稳定存在，harness 的价值就被确认了。*</p>
+<h2>原文链接</h2>
+<ul><li>同一个模型，换个 Harness 差 7.1 分 — https://www.bilibili.com/video/BV1odUjzUEmx</li><li>小鲸鱼记忆框架 v2：非插件、省 Token — https://www.bilibili.com/video/BV1QiUpzoE1o</li><li>[赤石插件] 我修复了 dsh 要花费 Token 的 BUG — https://www.bilibili.com/video/BV1gvUnzSEy3</li><li>dsh-flash-presets v0.4.3 — https://www.bilibili.com/video/BV1MQUszxErZ</li><li>表情包插件 1.1.2：大肥鱼会玩梗了 — https://www.bilibili.com/video/BV1jWUEzJETt</li></ul></div>
+<div class="note">本站由自动化流程维护：每 30 分钟收录一次，内容来自 B 站公开信息，仅作索引与摘要。若链接失效或内容有误，请联系维护者。</div>
+</div></body></html>
