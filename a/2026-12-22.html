@@ -1,0 +1,59 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 28 期｜DSH 圈的三个信号：开始做&quot;平替&quot;、走向纯本地、模型自己管理上下文</title><style>:root{--bg:#0f1115;--card:#171a21;--line:#262b36;--txt:#e6e8ee;--dim:#9aa3b2;--acc:#4da3ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.7 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:900px;margin:0 auto;padding:28px 18px 60px}
+header h1{font-size:22px;margin:0 0 6px}header p{color:var(--dim);margin:0 0 18px;font-size:13px}
+.stat{display:flex;gap:18px;color:var(--dim);font-size:13px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:18px}
+.stat b{color:var(--txt)}
+h2{font-size:16px;margin:26px 0 10px;padding-left:8px;border-left:3px solid var(--acc)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.item .t{font-weight:600;font-size:15px;margin-bottom:4px}
+.item .m{color:var(--dim);font-size:12px}
+.item .d{color:var(--dim);font-size:13px;margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tag{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line);border-radius:99px;padding:1px 8px;margin-right:6px}
+.back{display:inline-block;margin-bottom:14px;font-size:13px}
+.note{color:var(--dim);font-size:12px;margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
+.works{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}
+.wcover img{width:260px;border-radius:8px;display:block}
+.wmeta .wt{font-size:16px;font-weight:700;margin-bottom:6px}
+.wmeta .wm{color:var(--dim);font-size:12px;margin-bottom:10px}
+.wlink{font-size:13px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px;margin:10px 0}
+.gallery figure{margin:0}
+.gallery img{width:100%;border-radius:8px;border:1px solid var(--line);display:block;transition:transform .15s}
+.gallery a:hover img{transform:translateY(-2px);border-color:var(--acc)}
+.gallery .cap{font-size:11px;color:var(--dim);margin-top:6px;line-height:1.5}
+.chart{width:100%;border:1px solid var(--line);border-radius:10px;margin-bottom:12px}
+table.bt{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+table.bt td,table.bt th{border-bottom:1px solid var(--line);padding:7px;text-align:left}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}
+.chips a{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:3px 10px;color:var(--dim)}
+@media(max-width:520px){.works{flex-direction:column;align-items:flex-start}.wcover img{width:100%}}
+@media(max-width:520px){.wrap{padding:18px 12px 40px}}</style></head><body><div class="wrap">
+<header><h1><a href="index.html" style="color:inherit">DSH 观察站</a></h1><p>自动收录 DeepSeek Harness 生态里的新插件、新玩法、新教程</p></header>
+<a class="back" href="../index.html">← 返回</a>
+<h2>第 28 期｜DSH 圈的三个信号：开始做&quot;平替&quot;、走向纯本地、模型自己管理上下文</h2>
+<div class="m" style="color:#9aa3b2;font-size:12px;margin-bottom:14px">2026-12-22</div>
+<div class="article"><blockquote style="border-left:3px solid #262b36;margin:10px 0;padding:2px 12px;color:#9aa3b2">本期基于 103 条新增素材（12-20 起、已过滤且未在往期用过）筛出 5 条展开，判断只依据标题、简介与数据。</blockquote>
+<h2>信号一：&quot;别的工具有什么，我就给 DSH 做一个&quot;——平替成了固定选题</h2>
+<ul><li><strong>《做了一款 DeepSeek 版的 Skydive，已开源》</strong>（1997 播放，2:51）</li><li>上一期还有&quot;我的悬浮球插件，像是一个廉价版的 SkyDive&quot;（1486 播放）</li></ul>
+<p><strong>同一个对标对象（OpenAI 的 Skydive）一周内出现两次</strong>。这说明生态里出现了成熟的做法：<strong>看别家有什么、立刻做平替</strong>。</p>
+<p><strong>判断</strong>：对做插件的人来说这是&quot;最低风险的选题法&quot;（需求已经验证），但也是最容易撞车的一条。<strong>&quot;平替&quot;能起量，但很难起价</strong>——用户对平替的心理预期就是免费。</p>
+<h2>信号二：往&quot;纯本地&quot;走——零 Token 焦虑</h2>
+<ul><li><strong>《从零搭建纯本地多模态 AI 智能体：完全免费+没有限制+离线运行（Ollama + DeepSeek Harness）》</strong>（1376 播放，13:30）</li></ul>
+<p>&quot;零 Token 焦虑、数据不出本机、断网也能跑&quot;——这三个卖点正好对应前面所有的痛点（花钱、隐私、稳定）。</p>
+<p><strong>判断</strong>：本地化是这个生态里<strong>唯一能同时解决成本和安全</strong>的方向。它现在的短板是效果和折腾成本，但只要本地模型再强一代，这条线会吃掉一大块&quot;想省钱的用户&quot;。</p>
+<h2>信号三：上下文交给模型自己管</h2>
+<ul><li><strong>《让模型自己写规则整理上下文！dsh-context-selfedit》</strong>（850 播放，51 秒）：模型用四个工具，<strong>直接管理自己此刻看见的上下文</strong></li></ul>
+<p>第 15、16 期我们写过&quot;记忆做减法&quot;&quot;记忆打架&quot;。现在出现的是另一种解法：<strong>不是插件帮你管，是模型自己管</strong>。</p>
+<p><strong>判断</strong>：这是&quot;上下文治理&quot;的第三条路（前两条：压缩、外挂记忆）。好处是模型最知道自己需要什么；风险是<strong>它可能把该留的删了</strong>——所以这类插件一定要有&quot;审计/回滚&quot;。</p>
+<h2>一条值得注意的</h2>
+<p><strong>《手把手带你读透 DSH 源码：插件怎么挂、事件怎么派发、Agent Loop 怎么跑》</strong>（927 播放，<strong>11 小时 26 分</strong>）—— 第 8 期那种&quot;源码精读&quot;的深度内容还在出，而且越来越长。<strong>深度内容在有人看，只是看得慢</strong>。</p>
+<hr style="border:none;border-top:1px solid #262b36;margin:18px 0">
+<p>*本期最值得跟的一条线：那个纯本地方案会不会形成系列（比如&quot;本地 + 记忆 + 自动化&quot;）。如果一个月内出现三套类似的，说明&quot;零 Token 焦虑&quot;是比&quot;更好用&quot;更强的需求。*</p>
+<h2>原文链接</h2>
+<ul><li>做了一款 DeepSeek 版的 Skydive — https://www.bilibili.com/video/BV1b3ScztEPv</li><li>纯本地多模态智能体：Ollama + DSH — https://www.bilibili.com/video/BV12nSczHEK8</li><li>dsh-context-selfedit：模型自己管理上下文 — https://www.bilibili.com/video/BV1JxUszGEgq</li><li>DSH × Blender Alpha 2 预告 — https://www.bilibili.com/video/BV1HPSFz5EM4</li><li>手把手读透 DSH 源码（11 小时）— https://www.bilibili.com/video/BV1oDUWzKEKo</li></ul></div>
+<div class="note">本站由自动化流程维护：每 30 分钟收录一次，内容来自 B 站公开信息，仅作索引与摘要。若链接失效或内容有误，请联系维护者。</div>
+</div></body></html>

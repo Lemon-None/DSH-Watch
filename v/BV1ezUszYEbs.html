@@ -37,7 +37,7 @@ table.bt td,table.bt th{border-bottom:1px solid var(--line);padding:7px;text-ali
 <a class="back" href="../index.html">← 返回</a>
 <div class="item">
   <div class="t">为什么 dsh 没有 messages 数组？拆解 DeepSeek Harness 的 ReAct 双层循环｜源码精读第 1 课</div>
-  <div class="m">Youngs羊示 · 26 播放 · 5:47 · 2026-12-20</div>
+  <div class="m">Youngs羊示 · 200 播放 · 5:47 · 2026-12-20</div>
   <div class="d" style="-webkit-line-clamp:unset">自己写 Agent loop 时，我们习惯维护一个 messages 数组，把对话历史一条条 push 进去。但 dsh（DeepSeek Harness）偏偏没有这个数组——它维护的是一份只追加的 session log，每次请求时再从日志里推导出模型能看到的历史。
 这一课用双人对话的方式，带你把 dsh 的 ReAct 核心看全景：
 session / turn / step 三层生命周期，ReAct 的一轮到底对应哪一层
