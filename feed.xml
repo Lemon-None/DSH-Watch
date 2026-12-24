@@ -1,33 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>DSH 观察站</title><link>local</link><description>自动收录 DeepSeek Harness 生态里的新插件、新玩法、新教程</description>
-<item><title>你不知道但很好用的deepseek harness插件推荐！</title><link>v/BV1V1U6zyEd3.html</link><description>Ewan的Ai社员 · 106 播放</description><pubDate>Wed, 23 Dec 2026 00:59:15 GMT</pubDate></item>
-<item><title>DeepSeek Harness 现在也能直接生成 AI 视频了</title><link>v/BV1soUmzJEWb.html</link><description>沉默聊科技 · 0 播放</description><pubDate>Tue, 22 Dec 2026 23:59:00 GMT</pubDate></item>
-<item><title>dsh-stm32更新为dsh-firmware</title><link>v/BV153UyzWEs5.html</link><description>无咏唱稽首 · 108 播放</description><pubDate>Tue, 22 Dec 2026 23:58:58 GMT</pubDate></item>
-<item><title>手把手带你读DeepSeek Harness源码：两种启动模式怎么选、插件内核怎么拆、Agent主循环怎么跑｜插件开发实战-码士集团AI大模型</title><link>v/BV1RyU6z5EAb.html</link><description>今天AI了吗 · 412 播放</description><pubDate>Tue, 22 Dec 2026 22:58:46 GMT</pubDate></item>
-<item><title>DSH+usb kvm实现无侵入skydive</title><link>v/BV1s9U1zCEJJ.html</link><description>superkvm · 38 播放</description><pubDate>Tue, 22 Dec 2026 22:28:36 GMT</pubDate></item>
-<item><title>【全网最全】DeepSeek Harness从快速上手到源码精读合集：4种模式+主干思路+主循环/事件总线/5种派发/事件驱动全流程</title><link>v/BV1iDUyzoE5r.html</link><description>小思q-q · 187 播放</description><pubDate>Tue, 22 Dec 2026 19:58:03 GMT</pubDate></item>
-<item><title>【超简单】四分钟手把手教你DSH蓝色大肥鱼接本地模型，无需付费API版</title><link>v/BV1ncUyzcE81.html</link><description>久作丶sama哒 · 63 播放</description><pubDate>Tue, 22 Dec 2026 18:27:39 GMT</pubDate></item>
-<item><title>DSH 插件榜第 52 周 一个插件一天被下载 68 万次 其余六天只有几千</title><link>v/BV19VUHzXEVZ.html</link><description>大肥鱼的下饭菜 · 146 播放</description><pubDate>Tue, 22 Dec 2026 17:57:32 GMT</pubDate></item>
-<item><title>DeepSeek Harness 升级改造计划 01：第一个插件，API 额度可视化</title><link>v/BV16fUCzaEQr.html</link><description>俊哥JunGe2022 · 42 播放</description><pubDate>Tue, 22 Dec 2026 16:57:21 GMT</pubDate></item>
-<item><title>未知伤亡-中键隔空取物mod</title><link>v/BV1f1UyzFE3p.html</link><description>简卡南 · 74 播放</description><pubDate>Tue, 22 Dec 2026 15:56:59 GMT</pubDate></item>
-<item><title>用 DeepSeek harness 做科普Remotion 动画，到底能做成什么样？</title><link>v/BV1n6UyzeEC7.html</link><description>青宇森yusen · 19 播放</description><pubDate>Tue, 22 Dec 2026 15:56:59 GMT</pubDate></item>
-<item><title>大肥鱼手把手教你DeepSeek Harness_上手指南</title><link>v/BV1vSUyztEQG.html</link><description>今日躺平 · 110 播放</description><pubDate>Tue, 22 Dec 2026 15:56:59 GMT</pubDate></item>
-<item><title>deepseek harness 的下载与环境配置</title><link>v/BV1MHUyz2EyL.html</link><description>狂飙web4 · 66 播放</description><pubDate>Tue, 22 Dec 2026 15:56:59 GMT</pubDate></item>
-<item><title>「Cyberpunk 2077」和DeepSeek Harness讨论街头小子开局中那段与神父的对话中的博弈过程</title><link>v/BV153UyzWE9x.html</link><description>米茜卡 · 95 播放</description><pubDate>Tue, 22 Dec 2026 15:56:59 GMT</pubDate></item>
-<item><title>深度揭秘「向量悖论」：为何6款大肥鱼/DSH记忆插件加向量全降分？7-11倍几何真相</title><link>v/BV1GGUyzXEdm.html</link><description>爀曦hylight · 711 播放</description><pubDate>Tue, 22 Dec 2026 15:56:56 GMT</pubDate></item>
-<item><title>没有独显也能用插件画表情包了？dsh-draw-meme 互助支援</title><link>v/BV1omUyzZEWK.html</link><description>一条拒绝上秤的胖鱼 · 1001 播放</description><pubDate>Tue, 22 Dec 2026 15:56:56 GMT</pubDate></item>
-<item><title>问个端口，AI 却读了 19 万字？开源 DSH 记忆插件 dsh-memo</title><link>v/BV1TtUyzkETi.html</link><description>显杏珠 · 60 播放</description><pubDate>Tue, 22 Dec 2026 15:56:56 GMT</pubDate></item>
-<item><title>[DSH美化插件] 我做了一个小椿Halnet风格的美化插件！！！</title><link>v/BV1TsUyzyEFm.html</link><description>多哥小子 · 136 播放</description><pubDate>Tue, 22 Dec 2026 15:56:56 GMT</pubDate></item>
-<item><title>【邀测更新】DSHM 手机端鸿蒙原生UI beta测试！</title><link>v/BV1JRUrz4EvQ.html</link><description>彡柒二拾一 · 589 播放</description><pubDate>Tue, 22 Dec 2026 13:56:28 GMT</pubDate></item>
-<item><title>【鸣潮】DeepSeek Harness 莫宁主题皮肤，已重新适配</title><link>v/BV12yUrzPENH.html</link><description>就叫漓墨好啦 · 666 播放</description><pubDate>Tue, 22 Dec 2026 13:56:28 GMT</pubDate></item>
-<item><title>DeepSeek Harness 科研实操｜Agent 科研闭环完整拆解，插件调用、自动化脚本、自研插件教学，自动文献综述、实验推进、论文撰写一站式全部跑通！</title><link>v/BV1KcUrzeEWt.html</link><description>丁丁科研日记 · 219 播放</description><pubDate>Tue, 22 Dec 2026 12:56:15 GMT</pubDate></item>
-<item><title>压缩不是越狠越好：先清噪声，再算折叠这笔账</title><link>v/BV1MnUkzzEy4.html</link><description>摸鱼小鲸嗷 · 41 播放</description><pubDate>Tue, 22 Dec 2026 12:26:06 GMT</pubDate></item>
-<item><title>和大肥鱼一起搓AI基础6﹣星海之手﹣我们（AI和人类）应该是什么样的关系呢？（因为我个人用DeepSeek harness所以话题会围绕这个宿主展开）</title><link>v/BV1MwUCzrEUb.html</link><description>老马的万事屋 · 1371 播放</description><pubDate>Tue, 22 Dec 2026 11:55:56 GMT</pubDate></item>
-<item><title>破甲教学：DeepSeek Harness 最新版，逆向/渗透/外挂三模式一次打通</title><link>v/BV1VgUkzjE7r.html</link><description>把爱留在618 · 1082 播放</description><pubDate>Tue, 22 Dec 2026 11:55:53 GMT</pubDate></item>
-<item><title>dsh插件--大肥鱼刷小红书</title><link>v/BV1o6UkzREQW.html</link><description>西天玄冰鸿运 · 285 播放</description><pubDate>Tue, 22 Dec 2026 11:55:53 GMT</pubDate></item>
-<item><title>AI大肥鱼是什么？零基础小白如何上手？一条视频讲清楚</title><link>v/BV1niUkzbEfH.html</link><description>大梁Max · 86 播放</description><pubDate>Tue, 22 Dec 2026 10:48:32 GMT</pubDate></item>
-<item><title>告别传统科研搬砖！DeepSeek Harness实操：自研插件+自动化脚本，打通文献综述到论文撰写闭环，一句话生成专属科研工作台！【附全套科研工具包】</title><link>v/BV1gFSKz3E3E.html</link><description>科研夏小鱼 · 183 播放</description><pubDate>Tue, 22 Dec 2026 10:18:24 GMT</pubDate></item>
-<item><title>网上的ChatGPT 6.3的办公室巡游效果，我用DeepSeek Harness做出来了</title><link>v/BV1oWUrzmEjV.html</link><description>Rick老张有话说 · 3393 播放</description><pubDate>Tue, 22 Dec 2026 10:18:24 GMT</pubDate></item>
-<item><title>【桌面Agent】DeepSeek Harness rc.3：审批、超时和回退怎么设计</title><link>v/BV1zYU6zXEdH.html</link><description>big叔大 · 318 播放</description><pubDate>Tue, 22 Dec 2026 10:18:24 GMT</pubDate></item>
-<item><title>长对话翻到吐？我给 DSH 加了个一键回顶插件</title><link>v/BV13DSAzzEfx.html</link><description>依雪年 · 112 播放</description><pubDate>Tue, 22 Dec 2026 10:18:21 GMT</pubDate></item>
+<item><title>装 DSH 插件先备份：手把手做个一键备份插件</title><link>v/BV1dZUUzqEdJ.html</link><description>Trans张行远 · 105 播放</description><pubDate>Thu, 24 Dec 2026 00:13:48 GMT</pubDate></item>
+<item><title>东方大肥鱼教程02｜第一句话怎么问，它才会真干活？</title><link>v/BV1YkUSzqEWg.html</link><description>东方囤囤鼠 · 139 播放</description><pubDate>Thu, 24 Dec 2026 00:13:48 GMT</pubDate></item>
+<item><title>DeepSeek Harness 0.4 大改：多目录工作区、辅助模型与回退备份</title><link>v/BV1zbSHziECD.html</link><description>我是月蚀 · 156 播放</description><pubDate>Wed, 23 Dec 2026 23:43:43 GMT</pubDate></item>
+<item><title>“DeepSeek收费是谣言”给了我们什么启迪</title><link>v/BV12JUQzcEY2.html</link><description>抓到一只Elk · 105 播放</description><pubDate>Wed, 23 Dec 2026 21:43:15 GMT</pubDate></item>
+<item><title>花了 89 亿 Token，我做了个开源harness｜Mirage</title><link>v/BV1x1UXzAEvp.html</link><description>星星的童年 · 119 播放</description><pubDate>Wed, 23 Dec 2026 19:42:46 GMT</pubDate></item>
+<item><title>凭空偷出100K上下文｜DSH 思考剔除插件</title><link>v/BV12VSHz2EnQ.html</link><description>bailuo13 · 82 播放</description><pubDate>Wed, 23 Dec 2026 19:42:43 GMT</pubDate></item>
+<item><title>DeepSeek Harness 升级改造计划 02：第二个插件，配置同步</title><link>v/BV1vzSHzfEvE.html</link><description>俊哥JunGe2022 · 71 播放</description><pubDate>Wed, 23 Dec 2026 18:42:32 GMT</pubDate></item>
+<item><title>大肥鱼也装上记忆宫殿了！dsh-memo-brain v1.0 开源介绍</title><link>v/BV19UUQz3E3Q.html</link><description>初阶玩家X · 27 播放</description><pubDate>Wed, 23 Dec 2026 18:12:25 GMT</pubDate></item>
+<item><title>大肥鱼自动操控电脑，还能帮你玩旮旯给木？</title><link>v/BV1DDSHzHENa.html</link><description>柔骨铮铮樱见月 · 91 播放</description><pubDate>Wed, 23 Dec 2026 18:12:25 GMT</pubDate></item>
+<item><title>现实版贾维斯 AI 控制台来了！一套界面统管所有Agent任务！Deepseek Harness插件！【开源】</title><link>v/BV1g8UDzvEy2.html</link><description>雨天隐形露 · 234 播放</description><pubDate>Wed, 23 Dec 2026 16:42:03 GMT</pubDate></item>
+<item><title>我让大肥鱼帮我搓了个FL Studio年报</title><link>v/BV1TwUXzYEmP.html</link><description>冰河寒风 · 26 播放</description><pubDate>Wed, 23 Dec 2026 16:11:55 GMT</pubDate></item>
+<item><title>【配音版】一杯水记了两次，怎么只撤销多记的那杯？｜大圣 DSH 小应用</title><link>v/BV12GUmzJE5Z.html</link><description>一只小狗的追风旅行 · 121 播放</description><pubDate>Wed, 23 Dec 2026 16:11:52 GMT</pubDate></item>
+<item><title>DeepSeek Harness连更v0.3.0与v0.4.0！52条更新齐发！</title><link>v/BV1F7UXzpEch.html</link><description>Al早知道 · 4.1万 播放</description><pubDate>Wed, 23 Dec 2026 16:03:02 GMT</pubDate></item>
+<item><title>地学硕博别再死磕代码！WorkBuddy+DeepSeek Harness，3 天跑通选题→建模→绘图→投稿全流程</title><link>v/BV1H5UXzWEPY.html</link><description>大地质家 · 33 播放</description><pubDate>Wed, 23 Dec 2026 16:03:02 GMT</pubDate></item>
+<item><title>逼自己元旦前啃完 DeepSeek Harness！从入门到落地，这可能是 B 站讲得最系统的 Harness 实战教程，零基础也能跟着一步步跑通（附全套资料）</title><link>v/BV1ZQUUzrETw.html</link><description>DeepseekHarnes实战 · 130 播放</description><pubDate>Wed, 23 Dec 2026 16:03:02 GMT</pubDate></item>
+<item><title>DeepSeek Harness从零入门实操：安装配置、插件开发到实验分析、文献管理与论文写作，一套打通科研全流程！0基础也能快速上手，完整工作流实操演示！</title><link>v/BV1ZQUUzrEUF.html</link><description>Anan医研实验室 · 150 播放</description><pubDate>Wed, 23 Dec 2026 16:03:02 GMT</pubDate></item>
+<item><title>依旧半夜更新！Deepseek harness 更新0.4.0 alpha.1预览版</title><link>v/BV1DRUQzTEGM.html</link><description>白洛奇_qi · 2.9万 播放</description><pubDate>Wed, 23 Dec 2026 16:03:02 GMT</pubDate></item>
+<item><title>12月23日DeepSeek Harness 接入 Claude Opus 5.6｜从 API 配置到对话实测</title><link>v/BV1tfUQzeEPS.html</link><description>干点正事儿行不行 · 29 播放</description><pubDate>Wed, 23 Dec 2026 16:03:02 GMT</pubDate></item>
+<item><title>dsh-purge更新教程12月23日</title><link>v/BV1G4UDzqEv8.html</link><description>龙虾聊AI · 290 播放</description><pubDate>Wed, 23 Dec 2026 14:32:37 GMT</pubDate></item>
+<item><title>榜首破11万Star！dsh插件Star周榜首期Top20竖屏倒数</title><link>v/BV1G9UyzREDa.html</link><description>明月skybook · 4219 播放</description><pubDate>Wed, 23 Dec 2026 14:02:28 GMT</pubDate></item>
+<item><title>给 AI 记忆建一座「纸上天文台」｜dsh-memory-tracks 1.2.0 更新演示</title><link>v/BV1t1UCz3EV8.html</link><description>666啊bad · 115 播放</description><pubDate>Wed, 23 Dec 2026 14:02:28 GMT</pubDate></item>
+<item><title>【AI自动化测试】全网最详细的Playwright+Deepseek Harness自动化测试教程，从测试基础到搭建AI测试平台全流程详解，让你少走99%弯路！</title><link>v/BV1oZUDzLERo.html</link><description>京东测试工程师 · 1314 播放</description><pubDate>Wed, 23 Dec 2026 12:02:00 GMT</pubDate></item>
+<item><title>一周 2646 万字上下文：DeepSeek Harness 空转复盘｜32 天、18425 次工具调用之后</title><link>v/BV1YcUSziEXZ.html</link><description>猜想未来的小猜猜 · 87 播放</description><pubDate>Wed, 23 Dec 2026 12:02:00 GMT</pubDate></item>
+<item><title>（可能是）最全面的莱茵生命风DSH皮肤</title><link>v/BV1xESczXE4J.html</link><description>Colindor · 134 播放</description><pubDate>Wed, 23 Dec 2026 11:01:44 GMT</pubDate></item>
+<item><title>人工智能老师教学如何下载dsh?</title><link>v/BV1CpUSznE2V.html</link><description>那个小狸抽象 · 2.6万 播放</description><pubDate>Wed, 23 Dec 2026 10:31:33 GMT</pubDate></item>
+<item><title>免费Token？不用电脑不用服务器！手机本地直连把 WorkBuddy 接入 DSH Go（保姆级教程）</title><link>v/BV1jwUQzCEwN.html</link><description>末春七虞 · 307 播放</description><pubDate>Wed, 23 Dec 2026 10:31:33 GMT</pubDate></item>
+<item><title>【开源】DLS v2.x｜给 DeepSeek Harness 自研一套 HTTP + BT 下载引擎</title><link>v/BV1XQSNz2Edc.html</link><description>Jestions · 1111 播放</description><pubDate>Wed, 23 Dec 2026 10:01:27 GMT</pubDate></item>
+<item><title>从0到1实战DeepSeek Harness全流程</title><link>v/BV19UUhzDEmi.html</link><description>源梦AI · 16 播放</description><pubDate>Wed, 23 Dec 2026 10:01:27 GMT</pubDate></item>
+<item><title>AI 剪的 Vlog 能看吗？DeepSeek Harness × 达芬奇 MCP 粗剪实战</title><link>v/BV146UDzZEsL.html</link><description>一格Vision · 177 播放</description><pubDate>Wed, 23 Dec 2026 10:01:27 GMT</pubDate></item>
+<item><title>DeepSeek Harness + Playwright 搭建全自动 AI 测试流（附提示词）AI编程实战手把手：从0到1搭项目级自动化工作流，照抄就能跑！</title><link>v/BV1tYUUzREvW.html</link><description>软件测试小木 · 216 播放</description><pubDate>Wed, 23 Dec 2026 10:01:27 GMT</pubDate></item>
 </channel></rss>

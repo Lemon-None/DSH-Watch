@@ -1,0 +1,59 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 30 期｜DSH 圈的三个信号：0.4.0 一次发 52 条更新、客户端被公开吐槽、&quot;向量悖论&quot;被挖出来</title><style>:root{--bg:#0f1115;--card:#171a21;--line:#262b36;--txt:#e6e8ee;--dim:#9aa3b2;--acc:#4da3ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.7 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:900px;margin:0 auto;padding:28px 18px 60px}
+header h1{font-size:22px;margin:0 0 6px}header p{color:var(--dim);margin:0 0 18px;font-size:13px}
+.stat{display:flex;gap:18px;color:var(--dim);font-size:13px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:18px}
+.stat b{color:var(--txt)}
+h2{font-size:16px;margin:26px 0 10px;padding-left:8px;border-left:3px solid var(--acc)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.item .t{font-weight:600;font-size:15px;margin-bottom:4px}
+.item .m{color:var(--dim);font-size:12px}
+.item .d{color:var(--dim);font-size:13px;margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tag{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line);border-radius:99px;padding:1px 8px;margin-right:6px}
+.back{display:inline-block;margin-bottom:14px;font-size:13px}
+.note{color:var(--dim);font-size:12px;margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
+.works{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}
+.wcover img{width:260px;border-radius:8px;display:block}
+.wmeta .wt{font-size:16px;font-weight:700;margin-bottom:6px}
+.wmeta .wm{color:var(--dim);font-size:12px;margin-bottom:10px}
+.wlink{font-size:13px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px;margin:10px 0}
+.gallery figure{margin:0}
+.gallery img{width:100%;border-radius:8px;border:1px solid var(--line);display:block;transition:transform .15s}
+.gallery a:hover img{transform:translateY(-2px);border-color:var(--acc)}
+.gallery .cap{font-size:11px;color:var(--dim);margin-top:6px;line-height:1.5}
+.chart{width:100%;border:1px solid var(--line);border-radius:10px;margin-bottom:12px}
+table.bt{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+table.bt td,table.bt th{border-bottom:1px solid var(--line);padding:7px;text-align:left}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}
+.chips a{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:3px 10px;color:var(--dim)}
+@media(max-width:520px){.works{flex-direction:column;align-items:flex-start}.wcover img{width:100%}}
+@media(max-width:520px){.wrap{padding:18px 12px 40px}}</style></head><body><div class="wrap">
+<header><h1><a href="index.html" style="color:inherit">DSH 观察站</a></h1><p>自动收录 DeepSeek Harness 生态里的新插件、新玩法、新教程</p></header>
+<a class="back" href="../index.html">← 返回</a>
+<h2>第 30 期｜DSH 圈的三个信号：0.4.0 一次发 52 条更新、客户端被公开吐槽、&quot;向量悖论&quot;被挖出来</h2>
+<div class="m" style="color:#9aa3b2;font-size:12px;margin-bottom:14px">2026-12-24</div>
+<div class="article"><blockquote style="border-left:3px solid #262b36;margin:10px 0;padding:2px 12px;color:#9aa3b2">第 30 期。本期基于 92 条新增素材（12-22 起、已过滤且未在往期用过）筛出 5 条展开，判断只依据标题、简介与数据。</blockquote>
+<h2>信号一：v0.4.0-alpha.1 来了，而且一次发 52 条更新</h2>
+<ul><li><strong>《连更 v0.3.0 与 v0.4.0，52 条更新齐发》</strong>（<strong>4.1 万播放</strong>，2:58）</li><li><strong>《依旧半夜更新！0.4.0-alpha.1 预览版》</strong>（2.9 万播放，5:04）</li></ul>
+<p>从 0.2 到 0.3 用了两周，从 0.3 到 0.4 只用了几天，<strong>而且一次 52 条更新</strong>。版本号跳一大级，更新密度还在加。</p>
+<p><strong>判断</strong>：这个节奏对生态是双刃剑。一方面功能追得很快；另一方面——第 20 期有人&quot;回退不了&quot;、第 24 期&quot;实测和说明对不上&quot;，<strong>Fast 不等于稳</strong>。官方现在最该补的可能不是功能，是 <strong>LTS + 回退通道</strong>。</p>
+<h2>信号二：客户端开始被公开吐槽</h2>
+<ul><li><strong>《谁设计的 DSH 客户端，太失败了》</strong>（<strong>1.7 万播放</strong>，1:48）：直接点名，建议&quot;新会话默认消失在工作区最上面&quot;这类基础交互</li></ul>
+<p>4 万播放的&quot;更新&quot;和 1.7 万播放的&quot;吐槽&quot;放在一起看很有意思：<strong>功能在狂奔，交互体验还在被用户指着改</strong>。</p>
+<p><strong>判断</strong>：这是&quot;能力先行、体验补课&quot;这条线的第四次出现（第 22 期开关找不到、第 24 期默认值反转、第 26 期桌面层自己造、第 30 期客户端被吐槽）。<strong>每次都是同一句话：官方在做新东西，用户在用旧体验</strong>。</p>
+<h2>信号三：&quot;向量悖论&quot;——加了向量，反而全降分</h2>
+<ul><li><strong>《深度揭秘「向量悖论」：为何 6 款记忆插件加向量全降分？7-11 倍几何真相》</strong>（1505 播放，6:16）：用同一套冻结标尺测出，给词法检索加一层 Embedding，分数反而下降</li></ul>
+<p>这是第 29 期&quot;24 款记忆插件横评&quot;的续篇——<strong>同一作者、同一套基准，这次挖的是一个反常识的结论</strong>：大家都以为加向量会更好，实测却是 6 款全降分。</p>
+<p><strong>判断</strong>：这是&quot;基准&quot;开始产生<strong>真知识</strong>的信号——不是排名，是&quot;<strong>一个被广泛相信的默认做法其实是错的</strong>&quot;。这种发现的价值远高于榜单本身。</p>
+<h2>一条值得注意的</h2>
+<p><strong>《榜首破 11 万 Star！插件 Star 周榜首期 Top20》</strong>（4219 播放）：用 Star 数做周榜，头部插件已经 <strong>11 万 Star</strong>。这个数字和我之前看到的&quot;1.25 万插件&quot;一起，说明<strong>这个生态的头部已经很大了</strong>。</p>
+<hr style="border:none;border-top:1px solid #262b36;margin:18px 0">
+<p>*第 30 期小结：30 天里，这个生态的节奏是&quot;版本越来越快、体验问题越来越明显、评测越来越硬&quot;。接下来的看点不是新功能，而是<strong>官方会不会终于停下来把体验和稳定补上</strong>——以及社区会不会变成真正的&quot;评测行业&quot;。*</p>
+<h2>原文链接</h2>
+<ul><li>连更 v0.3.0 与 v0.4.0，52 条更新齐发 — https://www.bilibili.com/video/BV1F7UXzpEch</li><li>0.4.0 alpha.1 预览版 — https://www.bilibili.com/video/BV1DRUQzTEGM</li><li>谁设计的 DSH 客户端，太失败了 — https://www.bilibili.com/video/BV127USz9ExG</li><li>向量悖论：6 款记忆插件加向量全降分 — https://www.bilibili.com/video/BV1GGUyzXEdm</li><li>插件 Star 周榜 Top20（榜首 11 万 Star）— https://www.bilibili.com/video/BV1G9UyzREDa</li></ul></div>
+<div class="note">本站由自动化流程维护：每 30 分钟收录一次，内容来自 B 站公开信息，仅作索引与摘要。若链接失效或内容有误，请联系维护者。</div>
+</div></body></html>
