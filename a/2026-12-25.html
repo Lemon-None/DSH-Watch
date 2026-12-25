@@ -1,0 +1,57 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 31 期｜DSH 圈的三个信号：0.4 终于补上&quot;回退备份&quot;、跨 harness 对比被标准化、插件开始上架云市场</title><style>:root{--bg:#0f1115;--card:#171a21;--line:#262b36;--txt:#e6e8ee;--dim:#9aa3b2;--acc:#4da3ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.7 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:900px;margin:0 auto;padding:28px 18px 60px}
+header h1{font-size:22px;margin:0 0 6px}header p{color:var(--dim);margin:0 0 18px;font-size:13px}
+.stat{display:flex;gap:18px;color:var(--dim);font-size:13px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:18px}
+.stat b{color:var(--txt)}
+h2{font-size:16px;margin:26px 0 10px;padding-left:8px;border-left:3px solid var(--acc)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.item .t{font-weight:600;font-size:15px;margin-bottom:4px}
+.item .m{color:var(--dim);font-size:12px}
+.item .d{color:var(--dim);font-size:13px;margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tag{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line);border-radius:99px;padding:1px 8px;margin-right:6px}
+.back{display:inline-block;margin-bottom:14px;font-size:13px}
+.note{color:var(--dim);font-size:12px;margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
+.works{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}
+.wcover img{width:260px;border-radius:8px;display:block}
+.wmeta .wt{font-size:16px;font-weight:700;margin-bottom:6px}
+.wmeta .wm{color:var(--dim);font-size:12px;margin-bottom:10px}
+.wlink{font-size:13px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px;margin:10px 0}
+.gallery figure{margin:0}
+.gallery img{width:100%;border-radius:8px;border:1px solid var(--line);display:block;transition:transform .15s}
+.gallery a:hover img{transform:translateY(-2px);border-color:var(--acc)}
+.gallery .cap{font-size:11px;color:var(--dim);margin-top:6px;line-height:1.5}
+.chart{width:100%;border:1px solid var(--line);border-radius:10px;margin-bottom:12px}
+table.bt{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+table.bt td,table.bt th{border-bottom:1px solid var(--line);padding:7px;text-align:left}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}
+.chips a{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:3px 10px;color:var(--dim)}
+@media(max-width:520px){.works{flex-direction:column;align-items:flex-start}.wcover img{width:100%}}
+@media(max-width:520px){.wrap{padding:18px 12px 40px}}</style></head><body><div class="wrap">
+<header><h1><a href="index.html" style="color:inherit">DSH 观察站</a></h1><p>自动收录 DeepSeek Harness 生态里的新插件、新玩法、新教程</p></header>
+<a class="back" href="../index.html">← 返回</a>
+<h2>第 31 期｜DSH 圈的三个信号：0.4 终于补上&quot;回退备份&quot;、跨 harness 对比被标准化、插件开始上架云市场</h2>
+<div class="m" style="color:#9aa3b2;font-size:12px;margin-bottom:14px">2026-12-25</div>
+<div class="article"><blockquote style="border-left:3px solid #262b36;margin:10px 0;padding:2px 12px;color:#9aa3b2">本期基于 93 条新增素材（12-23 起、已过滤且未在往期用过）筛出 5 条展开，判断只依据标题、简介与数据。</blockquote>
+<h2>信号一：0.4 补了两样我在前面催过的东西</h2>
+<ul><li><strong>《0.4 大改：多目录工作区、辅助模型与回退备份》</strong>（3054 播放，1:54）</li><li><strong>《跨版本大更新：新增主辅模型机制，可自行配置辅助模型》</strong>（<strong>2.2 万播放</strong>，3:08）</li><li><strong>《MCP 扩容 kimi 智谱，砍掉老工具》</strong>（2980 播放，4:22）</li></ul>
+<p><strong>&quot;回退备份&quot;这个词很关键</strong>。第 20 期有人因为旧包下架&quot;想回退也回退不了&quot;，第 24 期是&quot;实测和说明对不上&quot;。这三条连着写了两周，今天官方在 0.4 里补上了回退备份，还加了&quot;主辅模型&quot;（贵的做决策、便宜的干活，正好是第 17 期社区那个 `dsh-agy-bridge` 的思路被官方吸收）。</p>
+<p><strong>判断</strong>：这是&quot;预判被官方修复&quot;最典型的一次。<strong>官方在听，而且听得比想象中快</strong>——但它听的多半是&quot;社区已经在做的事&quot;（主辅模型、回退），而不是&quot;评论区喊的话&quot;。对做插件的人，这条比任何警告都狠：<strong>你做出来的好点子，三周后会变成官方功能</strong>。</p>
+<h2>信号二：跨 harness 对比，从&quot;一条结论&quot;变成&quot;标准化实验&quot;</h2>
+<ul><li><strong>《不同的 harness 上的 DeepSeek v4.1 flash 差多少》</strong>（8453 播放，5:48）：<strong>6 个 CLI agent、相同模型参数、统一隔离环境、同一道前端题 + 一道后端题</strong></li></ul>
+<p>第 27 期那条&quot;换个 harness 差 7.1 分&quot;还只是单点结论；这次做成了<strong>可复现的对照实验</strong>，还一次测了 6 个 harness。</p>
+<p><strong>判断</strong>：这是&quot;评测&quot;这个生态里进步最快的一条线——从榜单（29 期）到反常识发现（30 期）到对照实验（31 期）。<strong>以后&quot;哪个 harness 好&quot;会变成有实验数据的问题，而不是观点问题。</strong></p>
+<h2>信号三：插件开始上架&quot;云厂商市场&quot;</h2>
+<ul><li><strong>《我的开源项目被阿里云官方上架了，还跟 DeepSeek Harness、小龙虾放在一起》</strong>（5722 播放，3:11）</li></ul>
+<p>以前是&quot;插件在 GitHub / npm，靠 B 站视频被发现&quot;。这次是<strong>被云厂商官方收录进市场</strong>——分发渠道开始从&quot;社区目录&quot;走向&quot;厂商货架&quot;。</p>
+<p><strong>判断</strong>：渠道变化会影响谁能活下来。<strong>上架云市场意味着审核、分类、计费都有可能</strong>——这既是机会（流量更大），也是门槛（小作者可能进不去）。谁先把自己的插件做成&quot;厂商愿意上架&quot;的形态，谁就吃到这一波。</p>
+<hr style="border:none;border-top:1px solid #262b36;margin:18px 0">
+<p>*本期最值得跟的一条线：0.4 的&quot;回退备份&quot;到底好不好用（有没有人真的靠它回滚过）。如果它好使，第 20 期那种&quot;升上去回不来&quot;的抱怨会从每周几条降到零——那就是官方把体验补上的证据。*</p>
+<h2>原文链接</h2>
+<ul><li>0.4 大改：多目录工作区、辅助模型与回退备份 — https://www.bilibili.com/video/BV1zbSHziECD</li><li>跨版本大更新：新增主辅模型机制 — https://www.bilibili.com/video/BV1bcS4zwE4t</li><li>不同的 harness 上的 v4.1 flash 差多少 — https://www.bilibili.com/video/BV1D3SxzeEmT</li><li>开源项目被阿里云官方上架 — https://www.bilibili.com/video/BV1H5S4zHEuz</li><li>MCP 扩容 kimi 智谱，砍掉老工具 — https://www.bilibili.com/video/BV1X9StzCExA</li></ul></div>
+<div class="note">本站由自动化流程维护：每 30 分钟收录一次，内容来自 B 站公开信息，仅作索引与摘要。若链接失效或内容有误，请联系维护者。</div>
+</div></body></html>
