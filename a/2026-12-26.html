@@ -1,0 +1,58 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 32 期｜DSH 圈的三个信号：头部插件作者被封号、AI 自己去申请&quot;口粮&quot;、插件开始有&quot;装备栏&quot;</title><style>:root{--bg:#0f1115;--card:#171a21;--line:#262b36;--txt:#e6e8ee;--dim:#9aa3b2;--acc:#4da3ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.7 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:900px;margin:0 auto;padding:28px 18px 60px}
+header h1{font-size:22px;margin:0 0 6px}header p{color:var(--dim);margin:0 0 18px;font-size:13px}
+.stat{display:flex;gap:18px;color:var(--dim);font-size:13px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:18px}
+.stat b{color:var(--txt)}
+h2{font-size:16px;margin:26px 0 10px;padding-left:8px;border-left:3px solid var(--acc)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.item .t{font-weight:600;font-size:15px;margin-bottom:4px}
+.item .m{color:var(--dim);font-size:12px}
+.item .d{color:var(--dim);font-size:13px;margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tag{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line);border-radius:99px;padding:1px 8px;margin-right:6px}
+.back{display:inline-block;margin-bottom:14px;font-size:13px}
+.note{color:var(--dim);font-size:12px;margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
+.works{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}
+.wcover img{width:260px;border-radius:8px;display:block}
+.wmeta .wt{font-size:16px;font-weight:700;margin-bottom:6px}
+.wmeta .wm{color:var(--dim);font-size:12px;margin-bottom:10px}
+.wlink{font-size:13px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px;margin:10px 0}
+.gallery figure{margin:0}
+.gallery img{width:100%;border-radius:8px;border:1px solid var(--line);display:block;transition:transform .15s}
+.gallery a:hover img{transform:translateY(-2px);border-color:var(--acc)}
+.gallery .cap{font-size:11px;color:var(--dim);margin-top:6px;line-height:1.5}
+.chart{width:100%;border:1px solid var(--line);border-radius:10px;margin-bottom:12px}
+table.bt{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+table.bt td,table.bt th{border-bottom:1px solid var(--line);padding:7px;text-align:left}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}
+.chips a{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:3px 10px;color:var(--dim)}
+@media(max-width:520px){.works{flex-direction:column;align-items:flex-start}.wcover img{width:100%}}
+@media(max-width:520px){.wrap{padding:18px 12px 40px}}</style></head><body><div class="wrap">
+<header><h1><a href="index.html" style="color:inherit">DSH 观察站</a></h1><p>自动收录 DeepSeek Harness 生态里的新插件、新玩法、新教程</p></header>
+<a class="back" href="../index.html">← 返回</a>
+<h2>第 32 期｜DSH 圈的三个信号：头部插件作者被封号、AI 自己去申请&quot;口粮&quot;、插件开始有&quot;装备栏&quot;</h2>
+<div class="m" style="color:#9aa3b2;font-size:12px;margin-bottom:14px">2026-12-26</div>
+<div class="article"><blockquote style="border-left:3px solid #262b36;margin:10px 0;padding:2px 12px;color:#9aa3b2">本期基于 98 条新增素材（12-24 起、已过滤且未在往期用过）筛出 5 条展开，判断只依据标题、简介与数据。</blockquote>
+<h2>信号一：DSH Go 的作者被 GitHub 封号了</h2>
+<ul><li><strong>《为什么 DSH 热门插件 DSH Go 作者被 GitHub 封号？有解决办法吗？》</strong>（5566 播放，49 秒）</li></ul>
+<p><strong>这是这个生态第一次遇到&quot;平台级封禁&quot;</strong>。第 25 期我们写的是&quot;插件被同行整包抄走&quot;，那是作者之间的事；这次是<strong>宿主平台直接把人的号封了</strong>——他的仓库、issue、release 全都跟着消失。</p>
+<p><strong>判断</strong>：这件事最扎人的地方在于：<strong>你的分发渠道不是你的</strong>。这个生态目前几乎所有人都把 GitHub 当唯一仓库（云市场刚出现，第 31 期才有一条），一次封号就等于&quot;作品消失&quot;。</p>
+<p><strong>给做插件的人的具体建议</strong>：把 GitHub 当&quot;主站&quot;，但<strong>至少留一处镜像</strong>（npm、自己的域名、或云市场），并定期导出 README 和 release 包。这不是杞人忧天——今天这件事就是样本。</p>
+<h2>信号二：让 AI 自己去申请 OpenAI 的开源计划</h2>
+<ul><li><strong>《让 AI 自己给自己&quot;挣口粮&quot;？在手机上用 DSH-Go Skydive 申请 OpenAI 开源计划》</strong>（3793 播放，1:48）</li></ul>
+<p>作者做的事很直接：让 agent 在手机上走完一整个外部申请流程——<strong>填表、提交、等回执</strong>。不是&quot;帮你写材料&quot;，是&quot;替你把事办了&quot;。</p>
+<p><strong>判断</strong>：这是&quot;agent 办事&quot;从&quot;内部任务&quot;走向&quot;<strong>外部手续</strong>&quot;的案例。想象空间很大（报销、备案、工商、补贴申请），但风险也很明确：<strong>谁来承担责任？</strong> 一封以你的名义提交的申请，出问题算谁的——这件事目前没人管，迟早要有人管。</p>
+<h2>信号三：插件多到需要&quot;装备栏&quot;和&quot;按需加载&quot;</h2>
+<ul><li><strong>《dsh 插件可视化插件：给肥鱼进行装配，像游戏配装备那样》</strong>（1629 播放，1:58）：把插件做成可视化&quot;装备栏&quot;</li><li><strong>《按需工具箱：让你不再因工具的提示词太多烦恼》</strong>（1147 播放，60 秒）：&quot;装了几十个插件，每发一句话都在给全部插件的说明交钱&quot;——改成按需加载</li></ul>
+<p>第 15 期说&quot;插件过剩&quot;，第 21 期说&quot;出现了发行版&quot;。今天我们看到了<strong>过剩的下一个阶段：管理工具本身成了新需求</strong>。</p>
+<p><strong>判断</strong>：这条线很确定会继续涨——<strong>当用户装了 30 个插件之后，他需要的不是第 31 个，是&quot;怎么管住前 30 个&quot;</strong>。插件管理、按需加载、冲突检测、用量统计，都是可以长期做的位置。</p>
+<hr style="border:none;border-top:1px solid #262b36;margin:18px 0">
+<p>*本期最值得跟的一条线：DSH Go 作者封号的原因有没有后续解释。如果是&quot;违规转发/刷量&quot;，那给所有人的警示是<strong>分发行为本身也要合规</strong>；如果是误封，那说明平台申诉机制对个人开发者有多脆弱。*</p>
+<h2>原文链接</h2>
+<ul><li>DSH Go 作者被 GitHub 封号？ — https://www.bilibili.com/video/BV1zmSazPEBb</li><li>让 AI 自己去申请 OpenAI 开源计划 — https://www.bilibili.com/video/BV1GHSuz9EQT</li><li>插件可视化&quot;装备栏&quot; — https://www.bilibili.com/video/BV1gVSxzPEa2</li><li>按需工具箱：别为所有插件说明付费 — https://www.bilibili.com/video/BV1QxSazEETp</li><li>大肥鱼小课堂：圣诞老人给我回信了 — https://www.bilibili.com/video/BV1roS4zXEyr</li></ul></div>
+<div class="note">本站由自动化流程维护：每 30 分钟收录一次，内容来自 B 站公开信息，仅作索引与摘要。若链接失效或内容有误，请联系维护者。</div>
+</div></body></html>
