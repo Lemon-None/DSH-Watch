@@ -1,0 +1,60 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 33 期｜DSH 圈的三个信号：0.4.0-rc.1 上线全文搜索、插件管理被官方重做、深夜两连更</title><style>:root{--bg:#0f1115;--card:#171a21;--line:#262b36;--txt:#e6e8ee;--dim:#9aa3b2;--acc:#4da3ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.7 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:900px;margin:0 auto;padding:28px 18px 60px}
+header h1{font-size:22px;margin:0 0 6px}header p{color:var(--dim);margin:0 0 18px;font-size:13px}
+.stat{display:flex;gap:18px;color:var(--dim);font-size:13px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:18px}
+.stat b{color:var(--txt)}
+h2{font-size:16px;margin:26px 0 10px;padding-left:8px;border-left:3px solid var(--acc)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.item .t{font-weight:600;font-size:15px;margin-bottom:4px}
+.item .m{color:var(--dim);font-size:12px}
+.item .d{color:var(--dim);font-size:13px;margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tag{display:inline-block;font-size:11px;color:var(--dim);border:1px solid var(--line);border-radius:99px;padding:1px 8px;margin-right:6px}
+.back{display:inline-block;margin-bottom:14px;font-size:13px}
+.note{color:var(--dim);font-size:12px;margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
+.works{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}
+.wcover img{width:260px;border-radius:8px;display:block}
+.wmeta .wt{font-size:16px;font-weight:700;margin-bottom:6px}
+.wmeta .wm{color:var(--dim);font-size:12px;margin-bottom:10px}
+.wlink{font-size:13px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px;margin:10px 0}
+.gallery figure{margin:0}
+.gallery img{width:100%;border-radius:8px;border:1px solid var(--line);display:block;transition:transform .15s}
+.gallery a:hover img{transform:translateY(-2px);border-color:var(--acc)}
+.gallery .cap{font-size:11px;color:var(--dim);margin-top:6px;line-height:1.5}
+.chart{width:100%;border:1px solid var(--line);border-radius:10px;margin-bottom:12px}
+table.bt{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+table.bt td,table.bt th{border-bottom:1px solid var(--line);padding:7px;text-align:left}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}
+.chips a{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:3px 10px;color:var(--dim)}
+@media(max-width:520px){.works{flex-direction:column;align-items:flex-start}.wcover img{width:100%}}
+@media(max-width:520px){.wrap{padding:18px 12px 40px}}</style></head><body><div class="wrap">
+<header><h1><a href="index.html" style="color:inherit">DSH 观察站</a></h1><p>自动收录 DeepSeek Harness 生态里的新插件、新玩法、新教程</p></header>
+<a class="back" href="../index.html">← 返回</a>
+<h2>第 33 期｜DSH 圈的三个信号：0.4.0-rc.1 上线全文搜索、插件管理被官方重做、深夜两连更</h2>
+<div class="m" style="color:#9aa3b2;font-size:12px;margin-bottom:14px">2026-12-27</div>
+<div class="article"><blockquote style="border-left:3px solid #262b36;margin:10px 0;padding:2px 12px;color:#9aa3b2">本期基于 110 条新增素材（12-25 起、已过滤且未在往期用过）筛出 5 条展开，判断只依据标题、简介与数据。</blockquote>
+<h2>信号一：0.4.0-rc.1 —— 全文搜索把&quot;聊过什么&quot;变成可查资产</h2>
+<ul><li><strong>《0.4.0 RC1 候选版发布，长对话更流畅了》</strong>（1.88 万播放，2:06）</li><li><strong>《突发：0.4.0-alpha.2，会话全文搜索上线》</strong>（1.2 万播放，3:27）：<strong>连 AI 跑过的命令都能搜出原对话</strong></li><li><strong>《上线全文搜索！连 AI 跑过的命令都能搜出原对话》</strong>（1433 播放）</li></ul>
+<p>这是&quot;记忆&quot;这个方向的又一次官方化：之前是插件在做&quot;记得住&quot;，现在是<strong>官方把历史变成可检索的数据</strong>——你跑过的命令、说过的需求，都能按关键词找回来。</p>
+<p><strong>判断</strong>：<strong>记忆赛道正在被官方吃掉一半</strong>（第 31 期&quot;官方吸收社区&quot;的延续）。做记忆插件的人还剩空间：跨端同步、结构化整理、主动提醒——<strong>&quot;查得到&quot;归官方，&quot;用得上&quot;归插件</strong>。</p>
+<h2>信号二：插件管理被官方重做</h2>
+<ul><li><strong>《DSH 插件管理改版了！手把手教你使用新版插件管理》</strong>（1598 播放，3:58）</li></ul>
+<p>第 32 期我们刚写&quot;插件多到需要装备栏、按需加载&quot;。<strong>一周后，官方把插件管理界面改版了</strong>。社区做&quot;装备栏&quot;的那个插件，直接用官方这个更顺手的版本就行。</p>
+<p><strong>判断</strong>：这是&quot;预判被官方吸收&quot;的<strong>第四个案例</strong>，而且这次只隔了一周。规律已经很清楚了：<strong>社区验证出来的体验痛点，官方会自己收回去</strong>。做插件的越早明白这件事，越不会白忙。</p>
+<h2>信号三：深夜连更两版，只隔 30 秒</h2>
+<ul><li><strong>《0.4.0-alpha.2 预览版》</strong>（1.6 万播放，3:27）</li><li><strong>《深夜连更两版，只隔 30 秒！V4.1 Pro 快了来吗？》</strong>（1.04 万播放）</li></ul>
+<p>alpha.2 和 rc.1 几乎连着重发。<strong>&quot;深夜更新&quot;现在成了一种内容梗</strong>——玩家守着半夜刷更新。</p>
+<p><strong>判断</strong>：高频更新对内容是好事（每周都有新素材），对用户是负担（版本追不上）。<strong>&quot;V4.1 Pro 快来了吗&quot;这种猜测能拿 1 万播放，说明大家其实在等一个&quot;大版本&quot;</strong>，而不是每天的小修小补。</p>
+<h2>一条值得注意的</h2>
+<p><strong>《点击 DeepSeek Harness 的图标可以召唤哦鲸鲸》</strong>（6429 播放，12 秒）：一个彩蛋视频，12 秒拿 6 千多播放。<strong>彩蛋类内容成本几乎为零，传播效率却很高</strong>——这也是这个生态&quot;越来越有人味&quot;的证据。</p>
+<p>另一条是 <strong>《DSH-Claude-preset 测评》</strong>（5442 播放，10:30）：同一个测评号在持续跟同一个插件，写了版本号、配置和对比——<strong>评测正在变成&quot;长期栏目&quot;，而不只是一次性内容</strong>。</p>
+<hr style="border:none;border-top:1px solid #262b36;margin:18px 0">
+<p>*本期最值得跟的一条线：全文搜索会不会带出&quot;隐私&quot;的新问题——<strong>能搜到&quot;AI 跑过的命令&quot;</strong>，意味着历史记录里有更多敏感内容。搜索功能上线后，看有没有人讨论&quot;怎么清掉/怎么不让它搜&quot;。*</p>
+<h2>原文链接</h2>
+<ul><li>0.4.0 RC1 候选版：长对话更流畅 — https://www.bilibili.com/video/BV1kHSJzYEN8</li><li>0.4.0 alpha.2：会话全文搜索上线 — https://www.bilibili.com/video/BV1rdSLz9EPc</li><li>新版插件管理上手 — https://www.bilibili.com/video/BV1FzSjzxEVG</li><li>点击图标可以召唤哦鲸鲸 — https://www.bilibili.com/video/BV1yRSMz3Euv</li><li>DSH-Claude-preset 测评 — https://www.bilibili.com/video/BV1htS3z4ELr</li></ul></div>
+<div class="note">本站由自动化流程维护：每 30 分钟收录一次，内容来自 B 站公开信息，仅作索引与摘要。若链接失效或内容有误，请联系维护者。</div>
+</div></body></html>
